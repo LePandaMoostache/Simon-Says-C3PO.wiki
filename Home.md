@@ -5,7 +5,7 @@ As mentioned in the README.md, we are using the EK-TM4C123GXL LaunchPad Evaluati
 Below links are our project process, which can be also accessed by the Sidebar.
 
 1. [Project Introduction](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Project-Introduction)
-
+1. [Critical Aspect](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Critical-Aspects) 
 1. Flowcharts
      * [main.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/main.c-Flowchart)
      * [game.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/game.c-Flowcharts)
