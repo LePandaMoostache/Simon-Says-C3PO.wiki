@@ -22,4 +22,4 @@
                - Decrease timerSeconds by 1, that way next round is "faster"
                - Increase currentRound by 1, to indicate correct next round number
                - Jump to roundStart()
-![roundCheck](https://user-images.githubusercontent.com/61212602/82764741-f30c2900-9dc5-11ea-9d07-4cf234cbf8c3.png)
+![roundCheck](https://user-images.githubusercontent.com/61212602/82766953-38d1ed00-9dd8-11ea-940a-89ac68d88566.png)
