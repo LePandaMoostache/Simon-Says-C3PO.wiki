@@ -10,7 +10,6 @@
      1. If bool start is false, if by any chance while running
           - Error case: Prints "NOTHING HAPPENS"
 ![roundStart](https://user-images.githubusercontent.com/61212602/82764748-01f2db80-9dc6-11ea-8e21-f2349f3ae00b.png)
-
 1. roundCheck()
      1. For loop: Prints index number of COM array and user Array
      1. Is COM array same as user array?
