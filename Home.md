@@ -4,12 +4,12 @@ As mentioned in the README.md, we are using the EK-TM4C123GXL LaunchPad Evaluati
 
 Below links are our project process, which can be also accessed by the Sidebar.
 
-[Project Introduction](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Project-Introduction)
+1. [Project Introduction](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Project-Introduction)
 
-Flowcharts
-* [main.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/main.c-Flowchart)
-* [game.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/game.c-Flowcharts)
-* Interrupt Handlers
-  * [GPIOPortF_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---GPIOPortF_Handler)
-  * [UART0_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---UART0_Handler)
-  * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
+1. Flowcharts
+     * [main.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/main.c-Flowchart)
+     * [game.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/game.c-Flowcharts)
+     * Interrupt Handlers
+          * [GPIOPortF_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---GPIOPortF_Handler)
+          * [UART0_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---UART0_Handler)
+          * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
