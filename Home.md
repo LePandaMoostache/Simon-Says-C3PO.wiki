@@ -1,3 +1,15 @@
-Welcome to the Simon-Says-C3PO wiki!
+# Welcome to the Simon-Says-C3PO wiki!
 
-Testing the wiki out.
+As mentioned in the README.md, we are using the EK-TM4C123GXL LaunchPad Evaluation Kit. The code was made and compiled using Keil μVision v5.29 with Stellaris ICDI Debug Adapter Support, and Tera Term v4.105 as our output software simulation. 
+
+Below links are our project process, which can be also accessed by the Sidebar.
+
+[Project Introduction](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Project-Introduction)
+
+Flowcharts
+* [main.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/main.c-Flowchart)
+* [game.c](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/game.c-Flowcharts)
+* Interrupt Handlers
+  * [GPIOPortF_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---GPIOPortF_Handler)
+  * [UART0_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---UART0_Handler)
+  * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
