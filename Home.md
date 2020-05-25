@@ -14,5 +14,5 @@ Below links are our project process, which can be also accessed by the Sidebar.
           * [UART0_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---UART0_Handler)
           * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
 
-[![Demo](https://user-images.githubusercontent.com/61212602/82768203-5dcb5d80-9de2-11ea-9fc6-8d19c2d2a20a.png)](https://www.youtube.com/watch?v=XhDUr0nu5-Y&feature=youtu.be "Click to see the Demo")
+[![Demo](https://user-images.githubusercontent.com/61212602/82768288-fcf05500-9de2-11ea-954c-319bedc881dc.png)](https://www.youtube.com/watch?v=XhDUr0nu5-Y&feature=youtu.be "Click to see the Demo")
 
