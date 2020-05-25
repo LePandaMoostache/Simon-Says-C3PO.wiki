@@ -13,6 +13,7 @@ Below links are our project process, which can be also accessed by the Pages fea
           * [GPIOPortF_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---GPIOPortF_Handler)
           * [UART0_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---UART0_Handler)
           * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
+1. [How to verify TIMER0A](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/How-to-verify-TIMER0A)
 1. [Known Issues and Future Work](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Known-Issues-and-Future-Work)
 1. [References](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/References)
 
