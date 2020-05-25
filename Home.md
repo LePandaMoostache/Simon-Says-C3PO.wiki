@@ -15,5 +15,6 @@ Below links are our project process, which can be also accessed by the Sidebar.
           * [Timer0A_Handler](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Flowchart:-tivaSetup.c---Timer0A_Handler)
 1. [Known Issues and Future Work](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/Known-Issues-and-Future-Work)
 1. [References](https://github.com/LePandaMoostache/Simon-Says-C3PO/wiki/References)
+
 [![Demo](https://user-images.githubusercontent.com/61212602/82768288-fcf05500-9de2-11ea-954c-319bedc881dc.png)](https://www.youtube.com/watch?v=XhDUr0nu5-Y&feature=youtu.be "Click to see the Demo")
 
