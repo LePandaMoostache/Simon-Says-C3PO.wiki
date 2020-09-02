@@ -1,4 +1,4 @@
-_Disclaimer: This was our method to see our timer, there are be better methods out there. We achieved this through debugging and reviewing the [user guide of Saleae Analyzer](https://support.saleae.com/protocol-analyzers/analyzer-user-guides/using-async-serial)._
+_Disclaimer: This was our method to see our timer, there are better methods out there. We achieved this through debugging and reviewing the [user guide of Saleae Analyzer](https://support.saleae.com/protocol-analyzers/analyzer-user-guides/using-async-serial)._
 
 # Steps
 1. Connect the Logic Analzyer to the Tiva Board like below:
